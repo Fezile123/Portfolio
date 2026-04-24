@@ -14,23 +14,21 @@ const Header = ({ activeSection, scrollToSection }) => {
   }, []);
 
   const navItems = [
-  { id: 'home', label: 'Home' },
-  { id: 'about', label: 'About' },
-  { id: 'experience', label: 'Exp' },
-  { id: 'education', label: 'Edu' },
-  { id: 'certifications', label: 'Cert' },
-  { id: 'skills', label: 'Skills' },
-  { id: 'projects', label: 'Projects' },  
-  { id: 'contact', label: 'Contact' }
-];
+    { id: 'home', label: 'Home' },
+    { id: 'about', label: 'About' },
+    { id: 'experience', label: 'Exp' },
+    { id: 'education', label: 'Edu' },
+    { id: 'certifications', label: 'Cert' },
+    { id: 'skills', label: 'Skills' },
+    { id: 'projects', label: 'Projects' },
+    { id: 'contact', label: 'Contact' }
+  ];
 
   return (
     <header className={`header ${isScrolled ? 'scrolled' : ''}`}>
       <div className="nav-container">
         <div className="logo" onClick={() => scrollToSection('home')}>
-          <span className="logo-bracket"></span>
           <span className="logo-text">Mr Fezile Mnisi</span>
-          <span className="logo-bracket"></span>
         </div>
         
         <ul className={`nav-menu ${isMobileMenuOpen ? 'active' : ''}`}>

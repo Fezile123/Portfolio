@@ -16,9 +16,9 @@ const Footer = () => {
   ];
 
   const socialLinks = [
-    { icon: "fab fa-github", link: "https://github.com/Fezile123", label: "GitHub" },
-    { icon: "fab fa-linkedin-in", link: "https://www.linkedin.com/in/fezileamnisi/", label: "LinkedIn" },
-    { icon: "fas fa-envelope", link: "mailto:fezilemnisi92@gmal.com", label: "Email" }
+    { icon: "fab fa-github", link: "https://github.com/fezilemnisi", label: "GitHub" },
+    { icon: "fab fa-linkedin-in", link: "https://linkedin.com/in/fezile-mnisi", label: "LinkedIn" },
+    { icon: "fas fa-envelope", link: "mailto:fezilemnisi92@gmail.com", label: "Email" }
   ];
 
   const scrollToSection = (sectionId) => {
@@ -34,9 +34,7 @@ const Footer = () => {
         <div className="footer-top">
           <div className="footer-section">
             <div className="footer-logo">
-              <span className="logo-bracket"></span>
               <span className="logo-text">Fezile Mnisi</span>
-              <span className="logo-bracket"></span>
             </div>
             <p className="footer-description">
               Computer Science & Statistics Graduate passionate about building innovative 
@@ -87,50 +85,16 @@ const Footer = () => {
                 <i className="fas fa-map-marker-alt"></i>
                 <span>South Africa</span>
               </li>
-              <li>
-                <i className="fas fa-clock"></i>
-                <span>Available for opportunities</span>
-              </li>
             </ul>
-          </div>
-
-          <div className="footer-section">
-            <h3>Newsletter</h3>
-            <p className="newsletter-text">
-              Subscribe to get updates about my latest projects and opportunities.
-            </p>
-            <form className="newsletter-form" onSubmit={(e) => {
-              e.preventDefault();
-              alert("Thank you for subscribing! I'll keep you updated.");
-              e.target.reset();
-            }}>
-              <div className="newsletter-input">
-                <i className="fas fa-envelope"></i>
-                <input 
-                  type="email" 
-                  placeholder="Your email address" 
-                  required
-                />
-                <button type="submit">
-                  <i className="fas fa-paper-plane"></i>
-                </button>
-              </div>
-            </form>
           </div>
         </div>
 
         <div className="footer-bottom">
           <div className="footer-bottom-content">
             <p>&copy; {currentYear} Fezile Mnisi. All rights reserved.</p>
-            <div className="footer-bottom-links">
-              <a href="#privacy">Privacy Policy</a>
-              <span className="separator">|</span>
-              <a href="#terms">Terms of Service</a>
-              <span className="separator">|</span>
-              <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-                Back to Top <i className="fas fa-arrow-up"></i>
-              </button>
-            </div>
+            <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="back-to-top-btn">
+              Back to Top <i className="fas fa-arrow-up"></i>
+            </button>
           </div>
         </div>
       </div>
