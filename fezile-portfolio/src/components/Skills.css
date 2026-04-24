@@ -1,0 +1,33 @@
+.skills {
+  background: rgba(26, 31, 46, 0.5);
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid rgba(59, 130, 246, 0.1);
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-item {
+  background: #1a1f2e;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.skill-item:hover {
+  background: #3b82f6;
+  transform: translateY(-2px);
+  border-color: #3b82f6;
+}
+
+@media (max-width: 768px) {
+  .skills {
+    padding: 25px;
+  }
+}

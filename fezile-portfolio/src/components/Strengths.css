@@ -1,0 +1,43 @@
+.strengths {
+  background: rgba(26, 31, 46, 0.5);
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid rgba(59, 130, 246, 0.1);
+}
+
+.strengths-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.strength-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #1a1f2e;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+}
+
+.strength-item:hover {
+  background: #3b82f6;
+  transform: translateX(5px);
+}
+
+.strength-item i {
+  color: #10b981;
+  font-size: 0.8rem;
+}
+
+.strength-item:hover i {
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .strengths {
+    padding: 25px;
+  }
+}

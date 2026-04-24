@@ -1,0 +1,54 @@
+.education {
+  background: rgba(26, 31, 46, 0.5);
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid rgba(59, 130, 246, 0.1);
+}
+
+.edu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.edu-item {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  background: #1a1f2e;
+  padding: 18px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.edu-item:hover {
+  transform: translateX(5px);
+  background: #1e2436;
+}
+
+.edu-icon i {
+  font-size: 1.5rem;
+  color: #3b82f6;
+}
+
+.edu-content h3 {
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
+
+.edu-content p {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin-bottom: 4px;
+}
+
+.edu-content span {
+  font-size: 0.75rem;
+  color: #60a5fa;
+}
+
+@media (max-width: 768px) {
+  .education {
+    padding: 25px;
+  }
+}
